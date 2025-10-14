@@ -1,0 +1,8 @@
+* text=auto
+
+# Enforce LF for code files to avoid CRLF noise across OSes
+*.rs text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf

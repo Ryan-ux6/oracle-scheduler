@@ -1,0 +1,19 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Cargo
+# For applications, commit Cargo.lock (so don’t ignore it).
+# For libraries you might ignore it, but we’re building apps.
+# Cargo.lock stays tracked.
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Env & secrets
+.env
+.env.*
